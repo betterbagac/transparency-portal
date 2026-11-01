@@ -10,7 +10,8 @@ export default defineConfig({
   name: "Municipality of Bagac",
   shortName: "Bagac",
   operator: {
-    name: "Bagac Residents"
+    name: "BetterBagac.org",
+    url: "https://betterbagac.org"
   },
   siteUrl: "https://transparency.betterbagac.org",
   scope: {
