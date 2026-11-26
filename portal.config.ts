@@ -13,7 +13,7 @@ export default defineConfig({
     name: "BetterBagac.org",
     url: "https://betterbagac.org"
   },
-  siteUrl: "https://transparency.betterbagac.org",
+  siteUrl: "https://budget.betterbagac.org",
   scope: {
     offices: [],
     places: [
